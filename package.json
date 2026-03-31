@@ -1,0 +1,19 @@
+{
+  "name": "mcp-demo",
+  "version": "1.0.0",
+  "description": "A beginner-friendly demonstration of the Model Context Protocol (MCP)",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "server": "node dist/server.js",
+    "client": "node dist/client.js",
+    "demo": "node dist/client.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  }
+}
